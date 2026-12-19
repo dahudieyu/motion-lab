@@ -1,0 +1,53 @@
+/**
+ * 文件作用：全局样式入口。
+ *
+ * 引入主题变量并设置页面基础排版、盒模型与 Canvas 触摸行为。
+ * 页面布局与组件样式位于 src/styles/experience.module.css。
+ */
+
+@import "../styles/theme.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #030305;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+canvas {
+  display: block;
+  /* 让轨道控制器接管触屏手势，避免在画布上滑动时页面跟着滚动 */
+  touch-action: none;
+}
+
+::selection {
+  background: var(--color-scan);
+  color: var(--color-background);
+}

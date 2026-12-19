@@ -1,0 +1,53 @@
+/**
+ * 文件作用：全局样式入口：引入主题变量并设置基础排版与画布行为。
+ */
+
+@import "../styles/theme.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+}
+
+.mask-canvas canvas {
+  cursor: grab;
+}
+
+.mask-canvas canvas:active {
+  cursor: grabbing;
+}
+
+::selection {
+  background: var(--color-cinnabar);
+  color: var(--color-paper);
+}

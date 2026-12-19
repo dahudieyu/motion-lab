@@ -1,0 +1,36 @@
+/**
+ * 文件作用：「千面」数字戏台主题变量：墨色、宣纸、朱砂与鎏金。
+ */
+
+:root {
+  /* ---------- 色彩 ---------- */
+  --color-ink: #0f0e0c;
+  --color-ink-soft: #15120f;
+  --color-ink-deep: #080706;
+  --color-paper: #e9dfc9;
+  --color-paper-dim: #b9ad96;
+  --color-muted: #8e8371;
+  --color-gold: #c9a15a;
+  --color-gold-bright: #e8c98b;
+  --color-cinnabar: #a62b22;
+  --color-cinnabar-deep: #6e1713;
+  --color-line: rgba(201, 161, 90, 0.3);
+  --color-line-soft: rgba(201, 161, 90, 0.16);
+
+  /* 由角色切换的强调色（MaskExperience 内联覆盖） */
+  --accent: #c5402e;
+  --aura: #e45832;
+
+  /* ---------- 字体 ---------- */
+  --font-serif: "Songti SC", "Source Han Serif SC", "Noto Serif SC", "STSong", "SimSun",
+    Georgia, "Times New Roman", serif;
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas,
+    "Liberation Mono", monospace;
+
+  /* ---------- 动效 ---------- */
+  --duration-fast: 180ms;
+  --duration-ui: 320ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --focus-ring: 0 0 0 2px var(--color-ink), 0 0 0 4px var(--color-gold-bright);
+}

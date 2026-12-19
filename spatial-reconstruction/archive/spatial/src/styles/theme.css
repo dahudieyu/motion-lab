@@ -1,0 +1,52 @@
+/**
+ * 文件作用：V2 主题变量（颜色、字体、布局尺寸、间距、焦点与动效时长）。
+ *
+ * 与 src/config/scene.ts 的 THREE_COLORS 一一对应，修改主题色时两处同步。
+ * --color-muted 相比 V2 初始色值略加深，保证 10–11px 小字号文本的可读性。
+ */
+
+:root {
+  /* ---------- 主题色 ---------- */
+  --color-background: #e2e1d8;
+  --color-surface: #efeee5;
+  --color-ink: #333d36;
+  --color-ink-deep: #29322c;
+  --color-muted: #5b655a;
+  --color-border: #a7ada0;
+  --color-border-soft: #c6cabe;
+  --color-grid: #cdd0c4;
+  --color-scan: #73886f;
+  --color-accent: #a06b52;
+  --color-accent-strong: #8a5841;
+  --color-on-accent: #f4efe5;
+  --color-progress-track: #c8ccc0;
+
+  /* ---------- 字体 ---------- */
+  --font-sans: "Helvetica Neue", "Segoe UI", "Noto Sans SC", "PingFang SC",
+    "Microsoft YaHei", Arial, sans-serif;
+  --font-mono: "SFMono-Regular", "Cascadia Mono", "Cascadia Code", Consolas,
+    "Liberation Mono", Menlo, monospace;
+
+  /* ---------- 布局尺寸 ---------- */
+  --header-height: 72px;
+  --mode-width: 248px;
+  --metrics-width: 268px;
+
+  /* ---------- 间距与边界 ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 28px;
+  --hairline: 1px solid var(--color-border);
+  --hairline-soft: 1px solid var(--color-border-soft);
+  --radius-xs: 1px;
+
+  /* ---------- 焦点与动效 ---------- */
+  --focus-ring: 0 0 0 2px var(--color-background), 0 0 0 4px var(--color-accent);
+  --duration-fast: 150ms;
+  --duration-ui: 220ms;
+  --duration-mid: 360ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

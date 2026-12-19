@@ -1,0 +1,84 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --font-serif-display: "Cormorant Garamond Variable", "Songti SC", "Noto Serif SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans-ui: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --font-mono-data: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --surface-ink: #11151d;
+  --surface-scrim: rgba(14, 17, 23, 0.54);
+  --surface-drawer: rgba(13, 16, 22, 0.88);
+  --ink-primary: rgba(247, 244, 238, 0.94);
+  --ink-secondary: rgba(235, 229, 220, 0.72);
+  --ink-muted: rgba(224, 218, 209, 0.5);
+  --hairline: rgba(244, 238, 228, 0.14);
+  --hairline-strong: rgba(244, 238, 228, 0.28);
+
+  --season-accent: #f3b3c2;
+  --season-accent-soft: rgba(243, 179, 194, 0.16);
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--surface-ink);
+  color: var(--ink-primary);
+  font-family: var(--font-sans-ui);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--season-accent);
+  color: #11151d;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--season-accent);
+  outline-offset: 3px;
+}
+
+/* Custom hairline scrollbar for drawer */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--hairline-strong);
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
